@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pkl
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Bytecode cache
+*.pytest_cache/
+.pytest_cache/
+
+# Local configs
+*.local
+
+# Coverage
+htmlcov/
+.tox/
+.coverage*
+
+# Build
+build/
+dist/
+
+# Node (if any)
+node_modules/
